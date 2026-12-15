@@ -22,7 +22,6 @@
 *Since my core repositories are kept private for security and intellectual property reasons, here are some highlights of my recent engineering work:*
 
 - **AgroSpot (Android / Java):** Developed a comprehensive mobile application connecting farmers directly with buyers, engineering a scalable backend and intuitive mobile interface.
-- **Nexus Drive (Spring Boot / MySQL / Next.js):** Engineered a backend system using the Spring Boot framework, integrating a local relational database for optimized data storage, retrieval, and presentation.
 - **Mobile Messaging Platform (React Native / Java):** Conducted extensive alpha testing, full-stack bug tracking, and implemented complex UI features including an account removal screen with integrated animations.
 
 ### 🛠️ Tech Stack
